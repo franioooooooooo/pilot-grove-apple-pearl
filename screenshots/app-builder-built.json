@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Haven Bathrooms",
+      "hasCanvas": false,
+      "bodyTextLen": 4108,
+      "bodyTextHash": "a3a51dbe48b12b84f63c07f636b68f184d1c14204041d626aa8820c533b84211",
+      "bodyTextPrefix": "HavenBathrooms Services Process Portfolio About Book consultatio",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Haven Bathrooms",
+      "hasCanvas": false,
+      "bodyTextLen": 4057,
+      "bodyTextHash": "d9c525e6185991c60e8c8803c07a4831cf8b83fe0f4ce67e3dc5b56807705d01",
+      "bodyTextPrefix": "HavenBathrooms DESIGN · SUPPLY · INSTALL Bathrooms designed with",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
